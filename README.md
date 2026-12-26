@@ -39,7 +39,12 @@ Ask me about Data Analysis and Machine Learning.
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 ### GitHub Statistics
+### GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=avaivy&show_icons=true&theme=default)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=avaivy&show_icons=true&theme=default&hide_border=true" height="180" alt="GitHub Statistics"/>
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=avaivy&layout=compact&theme=default)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avaivy&layout=compact&theme=default&hide_border=true" height="180" alt="Top Languages"/>
+</p>
